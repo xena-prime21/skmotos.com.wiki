@@ -1,0 +1,1 @@
+Ready to receive reviews from our customers
